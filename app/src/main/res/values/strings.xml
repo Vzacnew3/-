@@ -1,0 +1,113 @@
+<resources>
+    <string name="app_name">Шагомер</string>
+
+    <!-- Навигация -->
+    <string name="nav_today">Сегодня</string>
+    <string name="nav_stats">Статистика</string>
+    <string name="nav_settings">Настройки</string>
+
+    <!-- Статусы датчика и разрешений -->
+    <string name="status_active">Подсчёт активен</string>
+    <string name="status_paused">На паузе</string>
+    <string name="status_permission_needed">Нужно разрешение</string>
+    <string name="status_no_sensor">Нет датчика шагов</string>
+    <string name="permission_banner_title">Разрешите доступ к физической активности</string>
+    <string name="permission_banner_body">Разрешение необходимо Android для стабильной работы фонового подсчёта шагов.</string>
+    <string name="notification_banner_title">Включите уведомления</string>
+    <string name="notification_banner_body">Чтобы фоновый подсчёт работал надёжно, приложению нужно показывать тихое уведомление в шторке.</string>
+    <string name="sensor_unavailable_title">Датчик движения недоступен</string>
+    <string name="sensor_unavailable_body">На этом устройстве не обнаружен акселерометр или датчик шагов. История и настройки остаются доступными.</string>
+    <string name="action_grant">Разрешить</string>
+    <string name="action_allow_notifications">Включить</string>
+
+    <!-- Экран Сегодня -->
+    <string name="today_steps_label">шагов сегодня</string>
+    <string name="today_goal_of">из %1$s</string>
+    <string name="today_goal_done">Цель выполнена</string>
+    <string name="today_goal_left">Осталось %1$s</string>
+    <string name="today_distance_caption">Пройдено сегодня</string>
+    <string name="metric_distance_title">Расстояние</string>
+    <string name="metric_step_length_title">Длина шага</string>
+    <string name="metric_mode_auto">Авто по росту</string>
+    <string name="metric_mode_manual">Вручную</string>
+    <string name="unit_km">км</string>
+    <string name="unit_m">м</string>
+    <string name="unit_cm">см</string>
+    <string name="action_pause_tracking">Поставить на паузу</string>
+    <string name="action_resume_tracking">Продолжить подсчёт</string>
+    <string name="action_start_tracking">Запустить подсчёт</string>
+
+    <!-- Уведомление фонового сервиса -->
+    <string name="notif_channel_name">Подсчёт шагов</string>
+    <string name="notif_channel_desc">Показывает текущий прогресс шагов и поддерживает фоновую работу счётчика</string>
+    <string name="notif_title_active">%1$s шагов · %2$s км</string>
+    <string name="notif_text_progress">Цель: %1$d%% (%2$s)</string>
+    <string name="notif_text_active_no_goal">Фоновый подсчёт активен</string>
+    <string name="notif_title_paused">Подсчёт на паузе</string>
+    <string name="notif_text_paused">За сегодня: %1$s шагов (%2$s км)</string>
+    <string name="notif_action_pause">Пауза</string>
+    <string name="notif_action_resume">Продолжить</string>
+
+    <!-- Экран Статистика -->
+    <string name="stats_title">Статистика</string>
+    <string name="stats_period_week">Неделя</string>
+    <string name="stats_period_month">Месяц</string>
+    <string name="stats_selected_day_hint">Нажмите на столбик, чтобы увидеть день</string>
+    <string name="stats_total_steps">Всего шагов</string>
+    <string name="stats_total_distance">Дистанция</string>
+    <string name="stats_average_steps">В среднем / день</string>
+    <string name="stats_best_day">Лучший день</string>
+    <string name="stats_goals_reached">Целей выполнено</string>
+    <string name="stats_active_days">Активных дней</string>
+    <string name="stats_goals_format">%1$d из %2$d дн.</string>
+    <string name="stats_goal_line">Цель %1$s</string>
+    <string name="stats_history_heading">По дням</string>
+    <string name="stats_empty_title">Пока нет данных за период</string>
+    <string name="stats_empty_body">Сделайте первые шаги с включённым датчиком — ежедневная статистика за 30 дней появится здесь автоматически.</string>
+    <string name="stats_day_today">Сегодня</string>
+    <string name="stats_day_yesterday">Вчера</string>
+    <string name="stats_steps_short">шаг.</string>
+
+    <!-- Экран Настройки -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_step_section">Длина шага и расстояние</string>
+    <string name="settings_mode_auto_title">Авторасчёт по росту</string>
+    <string name="settings_mode_manual_title">Ручная длина шага</string>
+    <string name="settings_height_label">Ваш рост</string>
+    <string name="settings_height_formula">Формула: рост × 0,415 = %1$d см</string>
+    <string name="settings_manual_step_label">Длина шага</string>
+    <string name="settings_active_step_preview">Сейчас используется: %1$d см</string>
+    <string name="settings_goal_section">Дневная цель</string>
+    <string name="settings_goal_toggle_desc">Показывать кольцо прогресса и линию цели на графике</string>
+    <string name="settings_goal_disabled_hint">Шаги и расстояние считаются без ограничения цели.</string>
+    <string name="settings_goal_value">%1$s шагов</string>
+    <string name="settings_tracking_section">Фоновый подсчёт</string>
+    <string name="settings_tracking_toggle_title">Считать шаги в фоне</string>
+    <string name="settings_tracking_toggle_desc">Показывает тихое уведомление с текущим прогрессом в шторке</string>
+    <string name="settings_source_label">Источник подсчёта</string>
+    <string name="settings_source_accel">Свой движок</string>
+    <string name="settings_source_hardware">Датчик телефона</string>
+    <string name="settings_source_accel_hint">Считает шаги по акселерометру — работает, даже если системный шагомер отключён.</string>
+    <string name="settings_source_hardware_hint">Использует встроенный счётчик шагов устройства.</string>
+    <string name="settings_sensitivity_label">Чувствительность</string>
+    <string name="settings_sensitivity_low">Низкая</string>
+    <string name="settings_sensitivity_medium">Средняя</string>
+    <string name="settings_sensitivity_high">Высокая</string>
+    <string name="settings_data_section">Локальная база данных</string>
+    <string name="settings_data_info">История за 30 дней хранится локально. Более старые записи удаляются автоматически.</string>
+    <string name="settings_records_count">Сохранено дней: %1$d</string>
+    <string name="settings_clear_history">Очистить историю</string>
+    <string name="settings_clear_dialog_title">Очистить всю историю?</string>
+    <string name="settings_clear_dialog_body">Все записи шагов за последние 30 дней будут удалены с этого устройства без возможности восстановления.</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_delete">Удалить</string>
+    <string name="history_cleared_snackbar">История шагов очищена</string>
+    <string name="cd_decrease">Уменьшить значение</string>
+    <string name="cd_increase">Увеличить значение</string>
+    <string name="cd_step_ring">Круговой индикатор прогресса шагов за сегодня</string>
+    <string name="cd_stats_chart">График шагов за выбранный период</string>
+    <string name="cd_goal_reached">Цель дня выполнена</string>
+    <string name="cd_distance_icon">Иконка расстояния</string>
+    <string name="cd_stride_icon">Иконка длины шага</string>
+    <string name="cd_status_icon">Индикатор состояния подсчёта</string>
+</resources>

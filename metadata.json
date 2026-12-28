@@ -1,0 +1,6 @@
+{
+  "name": "Шагомер",
+  "description": "Минималистичный шагомер с фоновым подсчётом, настройкой длины шага и статистикой за 30 дней в локальной базе Room.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
